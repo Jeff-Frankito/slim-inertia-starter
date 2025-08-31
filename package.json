@@ -1,0 +1,29 @@
+{
+  "name": "slim-inertia-starter",
+  "private": true,
+  "scripts": {
+    "dev:php": "php -S localhost:8080 -t public public/dev-server.php",
+    "dev:vite": "vite",
+    "dev": "concurrently -k -p \"[{name}]\" -n PHP,Vite -c blue,magenta \"npm:dev:php\" \"npm:dev:vite\"",
+    "build": "vite build",
+    "build:prod": "vite build && composer install --no-dev --optimize-autoloader",
+    "preview": "vite preview --port 5173"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.12",
+    "@tailwindcss/vite": "^4.1.12",
+    "@types/react": "^18.3.24",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^9.0.1",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^4.1.12",
+    "typescript": "^5.9.2",
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "@inertiajs/react": "^1.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
